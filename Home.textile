@@ -29,21 +29,17 @@ onto this branch should be good enough to be released
 (as a development release) and it should build and run
 on Mac OS X, Linux, and Windows.
 
-You should normally only do minor fixes on the 'next'
-branch (obviosly correct fixes). Normally, you should
-create an 'ai/topic' branch based on 'next' and work on
-that. I will then merge your topic branch in my 'next'
-branch (and you should merge your 'next' branches
-from mine).
+The 'next' branch is stable enough to base development
+work against. At the time of stable releases, though,
+I will probably rewind (reset) it to point to <tt>master</tt>
+branch. I will try to send out a warning to all who has
+forked from this repository before resetting.
 
-The 'next' branch may occasionally be reset at
-the time of the release, but I will make sure to warn
-you about before doing it.
+h3. The <tt>pu</tt> branch
 
-There is also a new branch 'pu', which contains
-everything in 'next', and also experimental stuff.
-Currently, I have merged in a new topic branch by
-Dan called 'dgud/vertex_arrays'. We are not sure
-that we will release it in 1.1. You should not base
-any branches on the 'pu' branch, only use it for building
-test versions. The 'pu' branch may be reset often.
+The <pu>branch</pu> (<i>proposed updates</i>)
+is contains everything in <tt>next</tt>, but also bleeding
+edge stuff that may not be ready or fully tested.
+You should generally only use the <tt>pu</tt> branch
+for testing - never base any branches on it - as it
+may be rewound quite often.
