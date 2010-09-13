@@ -1,11 +1,11 @@
 h2. Creating a remote
 
-To keep your branches in synch with my repository (@bjorng@'s), you will first need to
-add a remote name to access this repository:
+To keep your branches in synch with my repository (<b>bjorng</b>'s), you will first need to
+add a remote name to access my repository:
 
 @git remote add bjorng git://github.com/bjorng/wings.git@
 
-(The @bjorng@ part of the name could be anything, for instance @bg@ if you want a shorter name.)
+(The @bjorng@ part of the name could be anything, for instance @bg@ if you want to type less.)
 
 You only need to do this once.
 
@@ -53,10 +53,10 @@ There will be a message like this shown:
 h2. Resetting a branch
 
 It is sometimes necessary to reset one of your branches to again follow
-my branch. For instance, I could have pushed changes to my @next@ branch a
+my branch. For instance, I could have pushed changes to my @next@ branch at
 about the same time that you pushed changes to your @next@ branch.
 
-To again the synch our @next@ branches, first make sure that I have copied
+To the synch our @next@ branches, first make sure that I have copied
 your changes to my @next@ branch. When your changes are on my @next@
 branch, first make sure that the @next@ is current:
 
