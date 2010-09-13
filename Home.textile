@@ -38,8 +38,25 @@ forked from this repository before resetting.
 h3. The <tt>pu</tt> branch
 
 The <pu>branch</pu> (<i>proposed updates</i>)
-is contains everything in <tt>next</tt>, but also bleeding
+contains everything in <tt>next</tt>, but also bleeding
 edge stuff that may not be ready or fully tested.
 You should generally only use the <tt>pu</tt> branch
 for testing - never base any branches on it - as it
 may be rewound quite often.
+
+h3. Topic branches: <tt>ai/topic</tt>
+
+Topic branches are created for specific updates.
+The first part before the slash (two-four characters)
+identifies the author (it usually but not always the
+author's initials). After the slash follows the topic
+description.
+
+For instance, the branch <tt>bg/edge_array</tt>
+is my (Björn Gustavsson's) branch for using arrays
+instead of gb_trees for the edge table, and <tt>dgud/wxwidgets</tt>
+is Dan Gudmundsson's branch for migrating Wings
+to use WxWidgets (instead of ESDL).
+
+
+
