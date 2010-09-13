@@ -1,3 +1,18 @@
+Topic branches are in general not useful after a release. When I make the release, I rebase all
+topic branches before merging them, so that the history will get linear. I want to have an editing
+history that is easy to read five years from now, when I'll have to find out why a particular
+change was made or to find out when a particular feature was introduced.
+
+Therefore, after a release you should remove the topics branches that have been included in
+the release, both locally and in your Github repository.
+
+The reason that I care about this is that I see all of your published branches as remote branches
+in my repository and I might include the wrong branch in a release or forget a branch in a release.
+Therefore I would be very grateful if you remove all old branches after every release.
+
+Also, it would help me if you don't publish the 'pu' branch to your Github repositories. It will also
+end up in my repository.
+
 h2. Deleting branches at Github
 
 To delete a branch that has been published to Github:
@@ -12,7 +27,8 @@ To avoid having to type the name of all branches, the following script
 
 "git-clean-stale-branches":http://gist.github.com/154761
 
-can be used.
+can be used to remove all branches that don't exist in your local repository from
+your Github repository.
 
 h2. Cleaning out other's remote branches
 
