@@ -27,18 +27,16 @@ h2. Branches
 
 We use the following branches (inspired by the Git project).
 
-h3. The <tt>master</tt> branch
+h3. Development branches
 
-The <tt>master</tt> branch only contains tested updates and the tip of the <tt>master</tt>
-is supposed to be the most stable version of Wings. It will never be rewound (reset),
-so you can safely base your own branches on it.
+The following branches are used for development.
 
-h3. The <tt>maint</tt> branch
+h4. The <tt>maint</tt> branch
 
 The <tt>maint</tt> branch contains corrections for the latest stable release,
 currently corrections for the <tt>1.0</tt>> release.
 
-h3. The <tt>next</tt> branch
+h4. The <tt>next</tt> branch
 
 The <tt>next</tt> branch contains stuff that we will release in the next <tt>1.1.<i>x</i>.<i>y</i></tt> release.
 Anything that is merged onto this branch should be good enough to be released
@@ -48,14 +46,7 @@ The <tt>next</tt> branch is stable enough to base development work against. At t
 releases, though, I will probably rewind (reset) it to point to <tt>master</tt> branch.
 I will try to send out a warning to all who has forked from this repository before resetting.
 
-h3. The <tt>pu</tt> branch
-
-The <pu>branch</pu> (<i>proposed updates</i>) contains everything in <tt>next</tt>, 
-but also bleeding edge stuff that may not be ready or fully tested. You should generally
-only use the <tt>pu</tt> branch for testing - never base any branches on it - as it
-may be rewound quite often.
-
-h3. Topic branches: <tt>ai/topic</tt>
+h4. Topic branches: <tt>ai/topic</tt>
 
 Topic branches are created for specific updates. The first part before the slash
 (two-four characters) identifies the author (it usually but not always the
@@ -69,3 +60,32 @@ is Dan Gudmundsson's branch for migrating Wings to use WxWidgets
 Topic branches may be rebased, so you should generally not base branches
 on them. Topic branches will be deleted when they have been merged to the
 <tt>master</tt> branch.
+
+Normally only one person works on a topic branch, but if several people want to
+work on a topic branch, the branch should have the same name in all repositories
+(i.e. you should not change the author initials if you want to help someone with
+the work on a branch).
+
+Branch names should have different author initials if they are alternate ways to
+correct a bug/implement a new feature. For instance, I created the branch
+<tt>bg/aim_crash</tt> to fix a bug. Richard suggested a cleaner correction.
+His correction (not based on mine) should go into a new branch called
+<tt>rj/aim_crash</tt>.
+
+h3. Other branches
+
+The following branches are not meant for direct development.
+
+h4. The <tt>master</tt> branch
+
+The <tt>master</tt> branch only contains tested updates and the tip of the <tt>master</tt>
+is supposed to be the most stable version of Wings. It will never be rewound (reset),
+so you can safely base your own branches on it.
+
+h4. The <tt>pu</tt> branch
+
+The <pu>branch</pu> (<i>proposed updates</i>) contains everything in <tt>next</tt>, 
+but also bleeding edge stuff that may not be ready or fully tested. You should generally
+only use the <tt>pu</tt> branch for testing - never base any branches on it - as it
+may be rewound quite often.
+
