@@ -1,3 +1,46 @@
 h2. Wings3D
 
 We will use this repository at Github as the development repository for the Wings3D.
+There is another Git repository at Sourceforge that will only contain the 'master' branch
+and tags for all releases.
+
+h2. Branches
+
+We use the following branches.
+
+h3. The <tt>master</tt> branch
+
+The <tt>master</tt> branch only contains tested updates and the tip of the <tt>master</tt>
+is supposed to be the most stable version of Wings. It will never be rewound (reset),
+so you can safely base your own branches on it.
+
+h3. The <tt>maint</tt> branch
+
+The <tt>maint</tt> branch contains corrections for latest stable release.
+
+When the <tt>1.0</tt> release has been released, it will contain changes that are
+to appear in the <tt>1.0.1</tt> 
+
+h3. The <tt>next</tt>
+
+The <tt>next</tt> branch contains stuff that we will release
+in the next <tt>1.1.x.y</tt> release.
+
+You should normally only do minor fixes on the 'next'
+branch (obviosly correct fixes). Normally, you should
+create an 'ai/topic' branch based on 'next' and work on
+that. I will then merge your topic branch in my 'next'
+branch (and you should merge your 'next' branches
+from mine).
+
+The 'next' branch may occasionally be reset at
+the time of the release, but I will make sure to warn
+you about before doing it.
+
+There is also a new branch 'pu', which contains
+everything in 'next', and also experimental stuff.
+Currently, I have merged in a new topic branch by
+Dan called 'dgud/vertex_arrays'. We are not sure
+that we will release it in 1.1. You should not base
+any branches on the 'pu' branch, only use it for building
+test versions. The 'pu' branch may be reset often.
