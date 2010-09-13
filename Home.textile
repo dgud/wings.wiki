@@ -1,1 +1,3 @@
-Welcome to the wings wiki!
+h2. Wings3D
+
+We will use this repository at Github as the development repository for the Wings3D.
