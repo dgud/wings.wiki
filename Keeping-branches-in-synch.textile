@@ -74,25 +74,3 @@ branch. Now you can reset your @next@ branch:
 (The @--hard@ option will overwrite any files in the working tree with the contents of
 the files on the @next@ branch -- make sure that you don't have any unsaved changes
 in the working tree.)
-
-h2. Avoiding that our next branches diverge
-
-You have been working on a feature for two days and checked it in your @next@ branch.
-But you suspect that I might have checked a lot changes to my @next@ branch. What
-can you about it?
-
-First get my latest changes:
-
-@git fetch bjorng@
-
-Use the command @git status@. If the branches have diverged, the output could look
-like this:
-
-<pre>
-# On branch next
-# Your branch and 'bjorng/next' have diverged,
-# and have 1 and 2 different commit(s) each, respectively.
-#
-</pre>
-
-Yes, they have diverged, so what can be done about it?
