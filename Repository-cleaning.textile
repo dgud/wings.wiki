@@ -8,6 +8,12 @@ Several branches can be deleted at once:
 
 <tt>git push origin :_branch-name1_ :_branch-name2_ :_branch-name3_</tt>...
 
+To avoid having to type the name of all branches, the following script
+
+"git-clean-stale-branches":http://gist.github.com/154761
+
+can be used.
+
 h2. Cleaning out other's remote branches
 
 If you have fetched from my Github repository, remote branches will remain even if I have
