@@ -2,7 +2,7 @@ h2. Deleting branches at Github
 
 To delete a branch that has been published to Github:
 
-<tt>git push origin _branch-name_</tt>
+<tt>git push origin :_branch-name_</tt>
 
 h2. Cleaning out other's remote branches
 
