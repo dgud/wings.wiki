@@ -42,43 +42,32 @@ to appear in the <tt>1.0.1</tt>
 
 h3. The <tt>next</tt> branch
 
-The <tt>next</tt> branch contains stuff that we will release
-in the next <tt>1.1.x.y</tt> release. Anything that is merged
-onto this branch should be good enough to be released
-(as a development release) and it should build and run
-on Mac OS X, Linux, and Windows.
+The <tt>next</tt> branch contains stuff that we will release in the next <tt>1.1.x.y</tt> release.
+Anything that is merged onto this branch should be good enough to be released
+(as a development release) and it should build and run on Mac OS X, Linux, and Windows.
 
-The 'next' branch is stable enough to base development
-work against. At the time of stable releases, though,
-I will probably rewind (reset) it to point to <tt>master</tt>
-branch. I will try to send out a warning to all who has
-forked from this repository before resetting.
+The 'next' branch is stable enough to base development work against. At the time of stable
+releases, though, I will probably rewind (reset) it to point to <tt>master</tt> branch.
+I will try to send out a warning to all who has forked from this repository before resetting.
 
 h3. The <tt>pu</tt> branch
 
-The <pu>branch</pu> (<i>proposed updates</i>)
-contains everything in <tt>next</tt>, but also bleeding
-edge stuff that may not be ready or fully tested.
-You should generally only use the <tt>pu</tt> branch
-for testing - never base any branches on it - as it
+The <pu>branch</pu> (<i>proposed updates</i>) contains everything in <tt>next</tt>, 
+but also bleeding edge stuff that may not be ready or fully tested. You should generally
+only use the <tt>pu</tt> branch for testing - never base any branches on it - as it
 may be rewound quite often.
 
 h3. Topic branches: <tt>ai/topic</tt>
 
-Topic branches are created for specific updates.
-The first part before the slash (two-four characters)
-identifies the author (it usually but not always the
-author's initials). After the slash follows the topic
-description.
+Topic branches are created for specific updates. The first part before the slash
+(two-four characters) identifies the author (it usually but not always the
+author's initials). After the slash follows the topic description.
 
-For instance, the branch <tt>bg/edge_array</tt>
-is my (Björn Gustavsson's) branch for using arrays
-instead of gb_trees for the edge table, and <tt>dgud/wxwidgets</tt>
-is Dan Gudmundsson's branch for migrating Wings
-to use WxWidgets (instead of ESDL).
+For instance, the branch <tt>bg/edge_array</tt> is my (Björn Gustavsson's)
+branch for using arrays instead of gb_trees for the edge table, and <tt>dgud/wxwidgets</tt>
+is Dan Gudmundsson's branch for migrating Wings to use WxWidgets
+(instead of ESDL).
 
-Topic branches may be rebased, so you should
-generally not base branches on them. Topic branches
-will be deleted when they have been merged to the
+Topic branches may be rebased, so you should generally not base branches
+on them. Topic branches will be deleted when they have been merged to the
 <tt>master</tt> branch.
-
