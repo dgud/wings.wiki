@@ -4,9 +4,28 @@ We will use this repository at Github as the development repository for the Wing
 There is another Git repository at Sourceforge that will only contain the 'master' branch
 and tags for all releases.
 
+h2. Release naming
+
+There will soon be a 1.0 release. We have released two release candidates so far (1.0-rc1 and 1.0-rc2),
+there will be at least one more.
+
+After the 1.0 release, there will be two series of releases.
+
+h3. Correction releases: 1.0.x.y
+
+The releases named 1.0.x.y will only contain bug fixes (no new features). The idea is that the 1.0.x.y series of releases should always be the most stable release of Wings you can find.
+
+h3. Development releases: 1.1.x.y
+
+Releases named 1.1.x.y will be development releases, where you will find the bleeding edge stuff. We will try to keep these releases as stable as possible, but since there is always the 1.0.x.y release to fall back on, we will probably be a little bit more daring than we had been in the past. 
+
+h3. The next stable release: 1.2
+
+The next stable release, at some point in the future, will be called 1.2.
+
 h2. Branches
 
-We use the following branches.
+We use the following branches (inspired by the Git project).
 
 h3. The <tt>master</tt> branch
 
@@ -62,6 +81,4 @@ Topic branches may be rebased, so you should
 generally not base branches on them. Topic branches
 will be deleted when they have been merged to the
 <tt>master</tt> branch.
-
-
 
