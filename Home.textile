@@ -21,10 +21,13 @@ The <tt>maint</tt> branch contains corrections for latest stable release.
 When the <tt>1.0</tt> release has been released, it will contain changes that are
 to appear in the <tt>1.0.1</tt> 
 
-h3. The <tt>next</tt>
+h3. The <tt>next</tt> branch
 
 The <tt>next</tt> branch contains stuff that we will release
-in the next <tt>1.1.x.y</tt> release.
+in the next <tt>1.1.x.y</tt> release. Anything that is merged
+onto this branch should be good enough to be released
+(as a development release) and it should build and run
+on Mac OS X, Linux, and Windows.
 
 You should normally only do minor fixes on the 'next'
 branch (obviosly correct fixes). Normally, you should
