@@ -58,5 +58,10 @@ instead of gb_trees for the edge table, and <tt>dgud/wxwidgets</tt>
 is Dan Gudmundsson's branch for migrating Wings
 to use WxWidgets (instead of ESDL).
 
+Topic branches may be rebased, so you should
+generally not base branches on them. Topic branches
+will be deleted when they have been merged to the
+<tt>master</tt> branch.
+
 
 
