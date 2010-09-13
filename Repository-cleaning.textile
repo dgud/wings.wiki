@@ -29,7 +29,11 @@ To avoid having to type the name of all branches, the following script
 "git-clean-stale-branches":http://gist.github.com/154761
 
 can be used to remove all branches that don't exist in your local repository from
-your Github repository.
+your Github repository. The script prints the command git command needed to
+remove the branches. To actually remove the branches, either copy and paste
+the command, or pipe its output to <tt>sh</tt> like this:
+
+<tt>git-clean-stale-branches | sh</tt>
 
 h2. Cleaning out other's remote branches
 
