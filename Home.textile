@@ -6,22 +6,22 @@ and tags for all releases.
 
 h2. Release naming
 
-There will soon be a 1.0 release. We have released two release candidates so far (1.0-rc1 and 1.0-rc2),
-there will be at least one more.
-
-After the 1.0 release, there will be two series of releases.
+We have two releases series.
 
 h3. Correction releases: 1.0.x.y
 
-The releases named 1.0.x.y will only contain bug fixes (no new features). The idea is that the 1.0.x.y series of releases should always be the most stable release of Wings you can find.
+The correction releases are based on 1.0 (which was released May 17, 2009). Further releases
+will be named <tt>1.0.<i>x</i>.<i>y</i></tt>. They will only contain bug fixes (no new features). 
+The idea is that the last release in the <tt>1.0.<i>x</i>.<i>y</i></tt> series of releases should always
+be the most stable release of Wings you can find.
 
 h3. Development releases: 1.1.x.y
 
-Releases named 1.1.x.y will be development releases, where you will find the bleeding edge stuff. We will try to keep these releases as stable as possible, but since there is always the 1.0.x.y release to fall back on, we will probably be a little bit more daring than we had been in the past. 
+Releases named <tt>1.1.<i>x</i>.<i>y</i></tt> will be development releases, where you will find the bleeding edge stuff. We will try to keep these releases as stable as possible, but since there is always a stable <tt>1.0.<i>x</i>.<i>y</i></tt> release to fall back on, we will probably be a little bit more daring than we had been in the past. 
 
 h3. The next stable release: 1.2
 
-The next stable release, at some point in the future, will be called 1.2.
+The next stable release, at some point in the future, will be called <tt>1.2</tt>.
 
 h2. Branches
 
@@ -35,18 +35,16 @@ so you can safely base your own branches on it.
 
 h3. The <tt>maint</tt> branch
 
-The <tt>maint</tt> branch contains corrections for latest stable release.
-
-When the <tt>1.0</tt> release has been released, it will contain changes that are
-to appear in the <tt>1.0.1</tt> 
+The <tt>maint</tt> branch contains corrections for the latest stable release,
+currently corrections for the <tt>1.0</tt>> release.
 
 h3. The <tt>next</tt> branch
 
-The <tt>next</tt> branch contains stuff that we will release in the next <tt>1.1.x.y</tt> release.
+The <tt>next</tt> branch contains stuff that we will release in the next <tt>1.1.<i>x</i>.<i>y</i></tt> release.
 Anything that is merged onto this branch should be good enough to be released
 (as a development release) and it should build and run on Mac OS X, Linux, and Windows.
 
-The 'next' branch is stable enough to base development work against. At the time of stable
+The <tt>next</tt> branch is stable enough to base development work against. At the time of stable
 releases, though, I will probably rewind (reset) it to point to <tt>master</tt> branch.
 I will try to send out a warning to all who has forked from this repository before resetting.
 
