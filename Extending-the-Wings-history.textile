@@ -48,3 +48,5 @@ If you all want to import tags for all releases, use this command:
 git fetch git://github.com/bjorng/wings-history-2001-2006.git '+refs/tags/*:refs/tags/*'
 </code>
 </pre>
+
+About 325 Kb of data will be downloaded.
