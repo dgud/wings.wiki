@@ -8,14 +8,14 @@ h2. Release naming
 
 We have two releases series.
 
-h3. Correction releases: 1.0.x.y
+h3. Correction releases: 1.0.<i>x</i>.<i>y</i>
 
 The correction releases are based on 1.0 (which was released May 17, 2009). Further releases
 will be named <tt>1.0.<i>x</i>.<i>y</i></tt>. They will only contain bug fixes (no new features). 
 The idea is that the last release in the <tt>1.0.<i>x</i>.<i>y</i></tt> series of releases should always
 be the most stable release of Wings you can find.
 
-h3. Development releases: 1.1.x.y
+h3. Development releases: 1.1.<i>x</i>.<i>y</i>
 
 Releases named <tt>1.1.<i>x</i>.<i>y</i></tt> will be development releases, where you will find the bleeding edge stuff. We will try to keep these releases as stable as possible, but since there is always a stable <tt>1.0.<i>x</i>.<i>y</i></tt> release to fall back on, we will probably be a little bit more daring than we had been in the past. 
 
