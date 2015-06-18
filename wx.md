@@ -1,5 +1,3 @@
-Welcome to the wings wiki!
-
 Todo list:
 
 Issues with wx branch:
