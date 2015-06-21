@@ -37,4 +37,3 @@ In one test I got a different error (I couldn't repeat it again):
 >   {wings_wm,do_dispatch,2,[{file,"wings_wm.erl"},{line,733}]},
 >   {wings_wm,get_and_dispatch,0,[{file,"wings_wm.erl"},{line,633}]},
 >   {wings,init,1,[{file,"wings.erl"},{line,160}]}]}
-
