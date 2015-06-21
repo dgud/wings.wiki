@@ -17,10 +17,10 @@ Other things
 ***
 Result tests by Micheus
 * Select->Similar Area...,Similar Normals... and Similar Material...: something has been changed in the way wings_ask:preview worded and wings_dialog:preview works now. There are some wings_u:error_msg been displayed together with the preview dialog (in that situation, the preview used to be "ignored" - not displayed). I have no idea about what to fix. But,it would be good if it could work like before. Otherwise we need to move the test for selection to the first call in the menu processing.
-The situation for test is: none object was selected;
+The situation for test is: none object was selected before invoke the command;
 * View->Auto Rotate: auto rotate doesn't work if activated by the menu option. I checked the code and the wings_view:set_auto_rotate_timer happens only once for that option. By invoking via shortcut it happens continuously until we invoke it again (as expected);
 * Tools->Scene Info: we get a crash if the object is too thin.
-The situation for test is: an _Extract_ed face in the scene is enough to crash W3D;
+The situation for test is: an Extracted face in the scene is enough to crash W3D;
 Usually the error looks like this:
 
 > Reason: badarith
