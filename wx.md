@@ -4,9 +4,8 @@ Issues with wx branch:
 ***
 
 * Test on Mac
-* Selection Groups
 * Language setting for wx
-* Menus on small screens
+* Menus on small screens, fixed by moving menu and can use smaller fonts (system font).
 
 Other things
 * OpenGL min req vers?
